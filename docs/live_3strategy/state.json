@@ -1,16 +1,33 @@
 {
   "version": 1,
   "day_ist": "2026-12-15",
-  "cash": 97728.42307116724,
+  "cash": 97718.65022886012,
   "realized_pnl": 0,
   "daily_start_equity": 97728.42307116724,
-  "daily_drawdown_rs": 0,
+  "daily_drawdown_rs": 56.18277138225676,
   "peak_equity": 101374.85204049603,
   "max_drawdown_rs": 3744.4688547045225,
-  "trades_today": 0,
+  "trades_today": 1,
   "locked": false,
   "lock_reason": "",
-  "position": null,
+  "position": {
+    "trade_id": "465fd9d6a7a2492fbd20e3d6420568a2",
+    "signal_id": "B-ICNT_USDT-1797285000000-1",
+    "pair": "B-ICNT_USDT",
+    "side": "LONG",
+    "entry_price": 0.43688736,
+    "quantity": 44738.49876140488,
+    "entry_fee": 9.772842307116724,
+    "stop_price": 0.4347029232,
+    "target_price": 0.4412562336,
+    "opened_at": "2026-12-14T21:56:36.228673+00:00",
+    "kind": "TURTLE+AF_STOCHZ+DTP",
+    "mfe_price": 0.4455,
+    "mae_price": 0.4295,
+    "turtle_signal": 1,
+    "af_signal": 1,
+    "dtp_signal": 1
+  },
   "last_signal": {
     "B-BZ_USDT": "B-BZ_USDT-1797213600000-1",
     "B-PUMP_USDT": "B-PUMP_USDT-1794234300000-1",
@@ -45,7 +62,7 @@
     "B-CL_USDT": "B-CL_USDT-1797213600000-1",
     "B-NEAR_USDT": "B-NEAR_USDT-1796949000000--1",
     "B-ZEREBRO_USDT": "B-ZEREBRO_USDT-1792205700000-1",
-    "B-ICNT_USDT": "B-ICNT_USDT-1797185700000-1",
+    "B-ICNT_USDT": "B-ICNT_USDT-1797285000000-1",
     "B-INJ_USDT": "B-INJ_USDT-1794657600000--1",
     "B-Q_USDT": "B-Q_USDT-1792649100000-1",
     "B-XAU_USDT": "B-XAU_USDT-1796966400000--1",
@@ -100,36 +117,36 @@
     "B-TNSR_USDT": "B-TNSR_USDT-1797148800000--1"
   },
   "last_processed_bar": {
-    "B-BTC_USDT": 1797284700000,
-    "B-ETH_USDT": 1797284700000,
-    "B-SOL_USDT": 1797284700000,
-    "B-ZEC_USDT": 1797284700000,
-    "B-XAU_USDT": 1797284700000,
+    "B-BTC_USDT": 1797285000000,
+    "B-ETH_USDT": 1797285000000,
+    "B-SOL_USDT": 1797285000000,
+    "B-ZEC_USDT": 1797285000000,
+    "B-XAU_USDT": 1797285000000,
     "B-MOVR_USDT": 1791288300000,
-    "B-HYPE_USDT": 1797284700000,
-    "B-NEAR_USDT": 1797284700000,
-    "B-CL_USDT": 1797284700000,
+    "B-HYPE_USDT": 1797285000000,
+    "B-NEAR_USDT": 1797285000000,
+    "B-CL_USDT": 1797285000000,
     "B-QNT_USDT": 1797191700000,
-    "B-XRP_USDT": 1797284700000,
-    "B-XAG_USDT": 1797284700000,
-    "B-BZ_USDT": 1797284700000,
-    "B-DOGE_USDT": 1797284700000,
+    "B-XRP_USDT": 1797285000000,
+    "B-XAG_USDT": 1797285000000,
+    "B-BZ_USDT": 1797285000000,
+    "B-DOGE_USDT": 1797285000000,
     "B-SUI_USDT": 1797073500000,
-    "B-ENA_USDT": 1797284700000,
+    "B-ENA_USDT": 1797285000000,
     "B-UNI_USDT": 1797256800000,
     "B-WLD_USDT": 1796645100000,
     "B-PUMP_USDT": 1796172900000,
-    "B-1000PEPE_USDT": 1797284700000,
-    "B-BTW_USDT": 1797284700000,
-    "B-BNB_USDT": 1797284700000,
-    "B-TRUMP_USDT": 1797284700000,
+    "B-1000PEPE_USDT": 1797285000000,
+    "B-BTW_USDT": 1797285000000,
+    "B-BNB_USDT": 1797285000000,
+    "B-TRUMP_USDT": 1797285000000,
     "B-AAVE_USDT": 1797192600000,
     "B-ADA_USDT": 1796913600000,
     "B-LINK_USDT": 1797113400000,
     "B-US_USDT": 1791808500000,
     "B-ONDO_USDT": 1795995900000,
     "B-SOON_USDT": 1790871300000,
-    "B-TAO_USDT": 1797284700000,
+    "B-TAO_USDT": 1797285000000,
     "B-AVAX_USDT": 1797118800000,
     "B-MON_USDT": 1797190800000,
     "B-GTC_USDT": 1792794600000,
@@ -142,7 +159,7 @@
     "B-ONE_USDT": 1794496500000,
     "B-ZRO_USDT": 1791878700000,
     "B-NIGHT_USDT": 1791074100000,
-    "B-STRK_USDT": 1797284700000,
+    "B-STRK_USDT": 1797285000000,
     "B-BEAMX_USDT": 1793651400000,
     "B-AXS_USDT": 1791161700000,
     "B-MUBARAK_USDT": 1791218100000,
@@ -158,7 +175,7 @@
     "B-API3_USDT": 1791338700000,
     "B-RAYSOL_USDT": 1791469200000,
     "B-MET_USDT": 1794150300000,
-    "B-NATGAS_USDT": 1797284700000,
+    "B-NATGAS_USDT": 1797285000000,
     "B-OGN_USDT": 1791970200000,
     "B-KAIA_USDT": 1791711300000,
     "B-TIA_USDT": 1792549500000,
@@ -186,7 +203,7 @@
     "B-ZEREBRO_USDT": 1792233300000,
     "B-AKE_USDT": 1796040600000,
     "B-SIREN_USDT": 1792301700000,
-    "B-ICNT_USDT": 1797284700000,
+    "B-ICNT_USDT": 1797285000000,
     "B-AVA_USDT": 1792395600000,
     "B-XMR_USDT": 1796586300000,
     "B-HBAR_USDT": 1796608800000,
@@ -218,7 +235,7 @@
     "B-HAEDAL_USDT": 1795846500000,
     "B-XAN_USDT": 1793258100000,
     "B-BLESS_USDT": 1796794200000,
-    "B-INIT_USDT": 1797284700000,
+    "B-INIT_USDT": 1797285000000,
     "B-PARTI_USDT": 1795976100000,
     "B-TRX_USDT": 1793580000000,
     "B-LSK_USDT": 1793613900000,
@@ -277,16 +294,16 @@
     "B-PORTAL_USDT": 1796836500000,
     "B-BLUR_USDT": 1795899300000,
     "B-CFG_USDT": 1795931100000,
-    "B-O_USDT": 1797284700000,
+    "B-O_USDT": 1797285000000,
     "B-THE_USDT": 1796028300000,
     "B-LAB_USDT": 1795979100000,
-    "B-FIGHT_USDT": 1797284700000,
+    "B-FIGHT_USDT": 1797285000000,
     "B-ROBO_USDT": 1796061300000,
     "B-EUL_USDT": 1796268000000,
     "B-SWARMS_USDT": 1796109300000,
     "B-VANA_USDT": 1796278200000,
     "B-RE_USDT": 1796125200000,
-    "B-RIVER_USDT": 1797284700000,
+    "B-RIVER_USDT": 1797285000000,
     "B-HANA_USDT": 1796207100000,
     "B-MEME_USDT": 1796579700000,
     "B-APE_USDT": 1796296200000,
@@ -299,13 +316,13 @@
     "B-AZTEC_USDT": 1796721300000,
     "B-ZETA_USDT": 1796988600000,
     "B-BB_USDT": 1796775000000,
-    "B-EDEN_USDT": 1797284700000,
+    "B-EDEN_USDT": 1797285000000,
     "B-IOTX_USDT": 1797034200000,
     "B-ALLO_USDT": 1796956800000,
     "B-KAT_USDT": 1796882700000,
     "B-UMA_USDT": 1797010500000,
     "B-WOO_USDT": 1797066600000,
-    "B-AT_USDT": 1797284700000,
+    "B-AT_USDT": 1797285000000,
     "B-BABY_USDT": 1797060600000,
     "B-PHAROS_USDT": 1797072000000,
     "B-GIGGLE_USDT": 1797174900000,
@@ -315,9 +332,9 @@
     "B-JOE_USDT": 1797202500000,
     "B-1000000MOG_USDT": 1797247500000,
     "B-ETC_USDT": 1797242400000,
-    "B-TAIKO_USDT": 1797284700000,
-    "B-SAPIEN_USDT": 1797284700000,
-    "B-MIRA_USDT": 1797284700000
+    "B-TAIKO_USDT": 1797285000000,
+    "B-SAPIEN_USDT": 1797285000000,
+    "B-MIRA_USDT": 1797285000000
   },
   "pairs": [
     "B-BTC_USDT",
@@ -332,13 +349,13 @@
     "B-CL_USDT",
     "B-INIT_USDT",
     "B-BZ_USDT",
-    "B-TAIKO_USDT",
     "B-MIRA_USDT",
+    "B-TAIKO_USDT",
     "B-BTW_USDT",
     "B-NEAR_USDT",
     "B-TRUMP_USDT",
-    "B-DOGE_USDT",
     "B-BNB_USDT",
+    "B-DOGE_USDT",
     "B-O_USDT",
     "B-SAPIEN_USDT",
     "B-1000PEPE_USDT",
@@ -351,15 +368,15 @@
     "B-AT_USDT",
     "B-NATGAS_USDT"
   ],
-  "events": 561555,
-  "signals": 329,
-  "accepted_signals": 214,
+  "events": 561585,
+  "signals": 330,
+  "accepted_signals": 215,
   "rejected_signals": 115,
   "errors": 28,
-  "updated_at": "2026-12-14T21:51:05.795611+00:00",
-  "heartbeat_at": "2026-12-14T21:51:05.795611+00:00",
-  "run_started_at": "2026-12-14T21:47:26.531039+00:00",
-  "run_finished_at": "2026-12-14T21:51:05.795611+00:00",
+  "updated_at": "2026-12-14T22:00:09.645538+00:00",
+  "heartbeat_at": "2026-12-14T22:00:09.645538+00:00",
+  "run_started_at": "2026-12-14T21:56:32.851233+00:00",
+  "run_finished_at": "2026-12-14T22:00:09.645538+00:00",
   "status": "LIVE_PAPER",
   "signal_map": {
     "B-BTC_USDT": {
@@ -367,35 +384,35 @@
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-ETH_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-SOL_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-ZEC_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-XAU_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
-      "dtp": 0,
-      "bar_time": 1797284700000
+      "dtp": 1,
+      "bar_time": 1797285000000
     },
     "B-MOVR_USDT": {
       "combined": 0,
@@ -409,21 +426,21 @@
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-NEAR_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-CL_USDT": {
       "combined": 0,
-      "turtle": 1,
+      "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-QNT_USDT": {
       "combined": 0,
@@ -437,28 +454,28 @@
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-XAG_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
-      "dtp": -1,
-      "bar_time": 1797284700000
+      "dtp": 0,
+      "bar_time": 1797285000000
     },
     "B-BZ_USDT": {
       "combined": 0,
       "turtle": 0,
-      "af": 1,
+      "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-DOGE_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-SUI_USDT": {
       "combined": 0,
@@ -472,7 +489,7 @@
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-UNI_USDT": {
       "combined": 0,
@@ -500,28 +517,28 @@
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-BTW_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-BNB_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-TRUMP_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-AAVE_USDT": {
       "combined": 0,
@@ -570,7 +587,7 @@
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-AVAX_USDT": {
       "combined": 0,
@@ -659,9 +676,9 @@
     "B-STRK_USDT": {
       "combined": 0,
       "turtle": 0,
-      "af": 0,
+      "af": -1,
       "dtp": 0,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-BEAMX_USDT": {
       "combined": 0,
@@ -773,7 +790,7 @@
       "turtle": 0,
       "af": 0,
       "dtp": 0,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-OGN_USDT": {
       "combined": 0,
@@ -965,11 +982,11 @@
       "bar_time": 1792301700000
     },
     "B-ICNT_USDT": {
-      "combined": 0,
+      "combined": 1,
       "turtle": 1,
-      "af": 0,
+      "af": 1,
       "dtp": 1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-AVA_USDT": {
       "combined": 0,
@@ -1190,10 +1207,10 @@
     },
     "B-INIT_USDT": {
       "combined": 0,
-      "turtle": 0,
-      "af": 0,
+      "turtle": 1,
+      "af": 1,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-PARTI_USDT": {
       "combined": 0,
@@ -1606,7 +1623,7 @@
       "turtle": 0,
       "af": 0,
       "dtp": 1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-THE_USDT": {
       "combined": 0,
@@ -1624,10 +1641,10 @@
     },
     "B-FIGHT_USDT": {
       "combined": 0,
-      "turtle": -1,
+      "turtle": 0,
       "af": 0,
       "dtp": 0,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-ROBO_USDT": {
       "combined": 0,
@@ -1668,8 +1685,8 @@
       "combined": 0,
       "turtle": 0,
       "af": 0,
-      "dtp": 0,
-      "bar_time": 1797284700000
+      "dtp": 1,
+      "bar_time": 1797285000000
     },
     "B-HANA_USDT": {
       "combined": 0,
@@ -1758,9 +1775,9 @@
     "B-EDEN_USDT": {
       "combined": 0,
       "turtle": -1,
-      "af": 0,
+      "af": -1,
       "dtp": 1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-IOTX_USDT": {
       "combined": 0,
@@ -1802,7 +1819,7 @@
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-BABY_USDT": {
       "combined": 0,
@@ -1872,32 +1889,32 @@
       "turtle": 0,
       "af": 0,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-SAPIEN_USDT": {
       "combined": 0,
       "turtle": 0,
-      "af": 0,
+      "af": -1,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-MIRA_USDT": {
       "combined": 0,
       "turtle": 0,
       "af": -1,
       "dtp": -1,
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     }
   },
   "af_diagnostics": {
     "B-BTC_USDT": {
       "ready": true,
-      "adaptive_length": 34,
-      "k": 42.11893247358072,
-      "d": 39.54713714251623,
-      "fisher": -0.15894650165891946,
-      "z": 1.1518744853814562,
-      "prev_z": 0.6126745173113377,
+      "adaptive_length": 28,
+      "k": 42.19057854200266,
+      "d": 41.06364559078182,
+      "fisher": -0.15747741229034767,
+      "z": 1.2670132370676537,
+      "prev_z": 1.151874485381457,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -1905,16 +1922,16 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-ETH_USDT": {
       "ready": true,
-      "adaptive_length": 30,
-      "k": 34.63130173062456,
-      "d": 32.43039879608737,
-      "fisher": -0.3176427883829068,
-      "z": 1.312382932448083,
-      "prev_z": 0.7355172690096237,
+      "adaptive_length": 28,
+      "k": 33.55906696764499,
+      "d": 33.44620015048917,
+      "fisher": -0.34150312429194474,
+      "z": 1.3731120750423924,
+      "prev_z": 1.3123829324480845,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -1922,16 +1939,16 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-XAU_USDT": {
       "ready": true,
-      "adaptive_length": 29,
-      "k": 45.43401097128114,
-      "d": 34.247606754867164,
-      "fisher": -0.09157490609029469,
-      "z": 0.45427856894984947,
-      "prev_z": -1.2657067591581959,
+      "adaptive_length": 25,
+      "k": 60.1484349790255,
+      "d": 45.208131655372846,
+      "fisher": 0.20582687309172967,
+      "z": 1.7924476960086788,
+      "prev_z": 0.4542785689498512,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -1939,16 +1956,16 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-SOL_USDT": {
       "ready": true,
-      "adaptive_length": 31,
-      "k": 47.68856447688544,
-      "d": 46.600138697885335,
-      "fisher": -0.0462616844485769,
-      "z": 1.1770216467059142,
-      "prev_z": 0.9386786822337604,
+      "adaptive_length": 20,
+      "k": 59.84848484848468,
+      "d": 51.21705257376457,
+      "fisher": 0.19957796945744638,
+      "z": 1.7320580358357218,
+      "prev_z": 1.1770216467059142,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -1956,16 +1973,16 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-ZEC_USDT": {
       "ready": true,
       "adaptive_length": 29,
-      "k": 21.680351662934484,
-      "d": 21.232479057808785,
-      "fisher": -0.6421960555394484,
-      "z": 0.547281529595907,
-      "prev_z": 0.25820399898737556,
+      "k": 22.924442232727966,
+      "d": 21.70523347433031,
+      "fisher": -0.6062912613348869,
+      "z": 0.7903594806720143,
+      "prev_z": 0.5472815295959066,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -1973,24 +1990,24 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-CL_USDT": {
       "ready": true,
-      "adaptive_length": 32,
-      "k": 12.191684284708208,
-      "d": 12.745394140744267,
-      "fisher": -0.9872010524247785,
-      "z": -1.2197471939416726,
-      "prev_z": -1.339665690114675,
-      "z_reversal_long": true,
+      "adaptive_length": 22,
+      "k": 6.131078224101755,
+      "d": 10.171482264506283,
+      "fisher": -1.3642643662228515,
+      "z": -2.440450169080058,
+      "prev_z": -1.2197471939416726,
+      "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": false,
       "stoch_cross_short": true,
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-SAND_USDT": {
       "ready": true,
@@ -2011,12 +2028,12 @@
     },
     "B-XRP_USDT": {
       "ready": true,
-      "adaptive_length": 34,
-      "k": 35.36585365853677,
-      "d": 31.233062330623454,
-      "fisher": -0.30149804178281986,
-      "z": 1.5397184186247421,
-      "prev_z": 0.6140036264904815,
+      "adaptive_length": 25,
+      "k": 40.04065040650417,
+      "d": 35.29810298102994,
+      "fisher": -0.20188581380091347,
+      "z": 2.0823130682002633,
+      "prev_z": 1.5397184186247421,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -2024,33 +2041,33 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-HYPE_USDT": {
       "ready": true,
       "adaptive_length": 27,
-      "k": 45.65378678844778,
-      "d": 46.18539829999376,
-      "fisher": -0.08714419038466731,
-      "z": 0.8088572155808565,
-      "prev_z": 0.6606546340096179,
+      "k": 46.512413160005735,
+      "d": 45.686156214334495,
+      "fisher": -0.06986518932614391,
+      "z": 0.9015594616325515,
+      "prev_z": 0.8088572155808565,
       "z_reversal_long": false,
       "z_reversal_short": false,
-      "stoch_cross_long": false,
-      "stoch_cross_short": true,
+      "stoch_cross_long": true,
+      "stoch_cross_short": false,
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-XAG_USDT": {
       "ready": true,
-      "adaptive_length": 27,
-      "k": 47.43589743589789,
-      "d": 39.31623931623941,
-      "fisher": -0.051327077030032565,
-      "z": 1.2943824581713086,
-      "prev_z": 0.23306515100830114,
+      "adaptive_length": 26,
+      "k": 55.12820512820573,
+      "d": 46.581196581196906,
+      "fisher": 0.10292602710208651,
+      "z": 1.8382092433504857,
+      "prev_z": 1.2943824581713086,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -2058,24 +2075,24 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-DOGE_USDT": {
       "ready": true,
-      "adaptive_length": 33,
-      "k": 39.62264150943365,
-      "d": 39.412997903563614,
-      "fisher": -0.21060673253815837,
-      "z": 1.2477740586265043,
-      "prev_z": 1.1500730694468229,
+      "adaptive_length": 26,
+      "k": 40.804269106155424,
+      "d": 39.8068737691376,
+      "fisher": -0.18603135755948466,
+      "z": 1.2221806445051668,
+      "prev_z": 1.2477740586265067,
       "z_reversal_long": false,
-      "z_reversal_short": false,
+      "z_reversal_short": true,
       "stoch_cross_long": true,
       "stoch_cross_short": false,
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-QNT_USDT": {
       "ready": true,
@@ -2096,37 +2113,37 @@
     },
     "B-BZ_USDT": {
       "ready": true,
-      "adaptive_length": 31,
-      "k": 9.163279132791628,
-      "d": 8.352392488570866,
-      "fisher": -1.1469297600682038,
-      "z": -1.4646542205303326,
-      "prev_z": -2.2578637039415987,
-      "z_reversal_long": true,
-      "z_reversal_short": false,
-      "stoch_cross_long": true,
-      "stoch_cross_short": false,
-      "bull": true,
-      "bear": false,
-      "reason": "LONG_TRIGGER",
-      "bar_time": 1797284700000
-    },
-    "B-NEAR_USDT": {
-      "ready": true,
-      "adaptive_length": 29,
-      "k": 33.328754578754705,
-      "d": 32.96550671550681,
-      "fisher": -0.3466766157963205,
-      "z": 1.1929093353391533,
-      "prev_z": 1.1733937900442228,
+      "adaptive_length": 20,
+      "k": 5.226608187135359,
+      "d": 6.940561657078578,
+      "fisher": -1.448863077639292,
+      "z": -2.0990625889158934,
+      "prev_z": -1.4646542205303337,
       "z_reversal_long": false,
       "z_reversal_short": false,
-      "stoch_cross_long": true,
-      "stoch_cross_short": false,
+      "stoch_cross_long": false,
+      "stoch_cross_short": true,
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
+    },
+    "B-NEAR_USDT": {
+      "ready": true,
+      "adaptive_length": 34,
+      "k": 30.764652014652267,
+      "d": 32.10927960927972,
+      "fisher": -0.40557258609625374,
+      "z": 0.9407192057147323,
+      "prev_z": 1.1929093353391533,
+      "z_reversal_long": false,
+      "z_reversal_short": false,
+      "stoch_cross_long": false,
+      "stoch_cross_short": true,
+      "bull": false,
+      "bear": false,
+      "reason": "NO_TRIGGER",
+      "bar_time": 1797285000000
     },
     "B-SUI_USDT": {
       "ready": true,
@@ -2199,11 +2216,11 @@
     "B-1000PEPE_USDT": {
       "ready": true,
       "adaptive_length": 34,
-      "k": 44.30943701903607,
-      "d": 42.338328608073446,
-      "fisher": -0.11430651355937212,
-      "z": 0.8539780058401417,
-      "prev_z": 0.6122516745665612,
+      "k": 47.87363304981767,
+      "d": 43.87741325772915,
+      "fisher": -0.04255300481504304,
+      "z": 0.9487782926561077,
+      "prev_z": 0.8539780058401417,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -2211,33 +2228,16 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-BNB_USDT": {
       "ready": true,
-      "adaptive_length": 29,
-      "k": 48.65759945596767,
-      "d": 47.03955570667599,
-      "fisher": -0.026854464494476576,
-      "z": 1.3477472737466127,
-      "prev_z": 1.275142804414732,
-      "z_reversal_long": false,
-      "z_reversal_short": false,
-      "stoch_cross_long": true,
-      "stoch_cross_short": false,
-      "bull": false,
-      "bear": false,
-      "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
-    },
-    "B-ENA_USDT": {
-      "ready": true,
-      "adaptive_length": 27,
-      "k": 57.08103259476741,
-      "d": 56.68983860677841,
-      "fisher": 0.14257901193583114,
-      "z": 1.4685698154625975,
-      "prev_z": 1.5367632054422093,
+      "adaptive_length": 24,
+      "k": 48.46152102459508,
+      "d": 47.86013827496345,
+      "fisher": -0.03077929556906799,
+      "z": 1.2354156808952375,
+      "prev_z": 1.3477472737466127,
       "z_reversal_long": false,
       "z_reversal_short": true,
       "stoch_cross_long": true,
@@ -2245,7 +2245,24 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
+    },
+    "B-ENA_USDT": {
+      "ready": true,
+      "adaptive_length": 28,
+      "k": 58.76901749726266,
+      "d": 57.16035929779764,
+      "fisher": 0.17721241324410747,
+      "z": 1.3872208380738225,
+      "prev_z": 1.4685698154625975,
+      "z_reversal_long": false,
+      "z_reversal_short": true,
+      "stoch_cross_long": true,
+      "stoch_cross_short": false,
+      "bull": false,
+      "bear": false,
+      "reason": "NO_TRIGGER",
+      "bar_time": 1797285000000
     },
     "B-MAGMA_USDT": {
       "ready": true,
@@ -2334,12 +2351,12 @@
     },
     "B-TAO_USDT": {
       "ready": true,
-      "adaptive_length": 30,
-      "k": 21.97656623886149,
-      "d": 24.54300405120082,
-      "fisher": -0.6335162498520366,
-      "z": 0.188084162394168,
-      "prev_z": 0.40080438556703124,
+      "adaptive_length": 31,
+      "k": 19.590063852359023,
+      "d": 21.689815952111072,
+      "fisher": -0.7060576305437023,
+      "z": -0.25517766040004575,
+      "prev_z": 0.188084162394168,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": false,
@@ -2347,7 +2364,7 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-AVAX_USDT": {
       "ready": true,
@@ -2369,11 +2386,11 @@
     "B-TRUMP_USDT": {
       "ready": true,
       "adaptive_length": 33,
-      "k": 24.07120743034056,
-      "d": 27.659751135783996,
-      "fisher": -0.5743897736930643,
-      "z": 0.7409408430122997,
-      "prev_z": 0.8808417225727614,
+      "k": 21.38480392156863,
+      "d": 23.485337117303043,
+      "fisher": -0.6509422212066046,
+      "z": 0.4439769387558615,
+      "prev_z": 0.7409408430122997,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": false,
@@ -2381,7 +2398,7 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-GTC_USDT": {
       "ready": true,
@@ -2521,37 +2538,37 @@
     },
     "B-BTW_USDT": {
       "ready": true,
-      "adaptive_length": 26,
-      "k": 7.459100859914685,
-      "d": 8.8233395390023,
-      "fisher": -1.2591079104366978,
-      "z": -1.8836903027421112,
-      "prev_z": -1.9923580870490334,
-      "z_reversal_long": true,
-      "z_reversal_short": false,
-      "stoch_cross_long": false,
-      "stoch_cross_short": true,
-      "bull": false,
-      "bear": false,
-      "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
-    },
-    "B-STRK_USDT": {
-      "ready": true,
-      "adaptive_length": 29,
-      "k": 66.50566893424035,
-      "d": 57.52641593035677,
-      "fisher": 0.34295549428307887,
-      "z": 2.457919481375741,
-      "prev_z": 2.848823642966727,
+      "adaptive_length": 23,
+      "k": 9.855240931647897,
+      "d": 8.354725702844277,
+      "fisher": -1.1067067121583376,
+      "z": -0.635478798512262,
+      "prev_z": -1.8836903027421112,
       "z_reversal_long": false,
-      "z_reversal_short": true,
+      "z_reversal_short": false,
       "stoch_cross_long": true,
       "stoch_cross_short": false,
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
+    },
+    "B-STRK_USDT": {
+      "ready": true,
+      "adaptive_length": 30,
+      "k": 54.17913832199549,
+      "d": 61.42747673782153,
+      "fisher": 0.08377822498851778,
+      "z": 1.6579974102947588,
+      "prev_z": 2.457919481375741,
+      "z_reversal_long": false,
+      "z_reversal_short": true,
+      "stoch_cross_long": false,
+      "stoch_cross_short": true,
+      "bull": false,
+      "bear": true,
+      "reason": "SHORT_TRIGGER",
+      "bar_time": 1797285000000
     },
     "B-BEAMX_USDT": {
       "ready": true,
@@ -2827,12 +2844,12 @@
     },
     "B-NATGAS_USDT": {
       "ready": true,
-      "adaptive_length": 26,
-      "k": 9.341133004926032,
-      "d": 7.7694616296148675,
-      "fisher": -1.1363380982584426,
-      "z": 1.5867648565553412,
-      "prev_z": 1.2517554708349061,
+      "adaptive_length": 29,
+      "k": 10.433569979715882,
+      "d": 9.060903880883465,
+      "fisher": -1.0749760472207865,
+      "z": 1.6155332747559759,
+      "prev_z": 1.5867648565553412,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -2840,7 +2857,7 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-OGN_USDT": {
       "ready": true,
@@ -3303,20 +3320,20 @@
     },
     "B-ICNT_USDT": {
       "ready": true,
-      "adaptive_length": 21,
-      "k": 8.080292581237957,
-      "d": 9.564730368480467,
-      "fisher": -1.215743684055046,
-      "z": -1.9027135941346867,
-      "prev_z": -2.2270420549994565,
+      "adaptive_length": 18,
+      "k": 10.932494665118519,
+      "d": 8.976640168344966,
+      "fisher": -1.0488275264069733,
+      "z": -1.5237798968275977,
+      "prev_z": -1.9027135941346867,
       "z_reversal_long": true,
       "z_reversal_short": false,
-      "stoch_cross_long": false,
-      "stoch_cross_short": true,
-      "bull": false,
+      "stoch_cross_long": true,
+      "stoch_cross_short": false,
+      "bull": true,
       "bear": false,
-      "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "reason": "LONG_TRIGGER",
+      "bar_time": 1797285000000
     },
     "B-AVA_USDT": {
       "ready": true,
@@ -3848,19 +3865,19 @@
     "B-INIT_USDT": {
       "ready": true,
       "adaptive_length": 11,
-      "k": 3.90480693063548,
-      "d": 4.641540363289202,
-      "fisher": -1.6015654770722947,
-      "z": -2.14701483382531,
-      "prev_z": -2.622644586833441,
+      "k": 4.729927718692248,
+      "d": 4.063674529394244,
+      "fisher": -1.501402901745651,
+      "z": -1.7141827118472972,
+      "prev_z": -2.14701483382531,
       "z_reversal_long": true,
       "z_reversal_short": false,
-      "stoch_cross_long": false,
-      "stoch_cross_short": true,
-      "bull": false,
+      "stoch_cross_long": true,
+      "stoch_cross_short": false,
+      "bull": true,
       "bear": false,
-      "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "reason": "LONG_TRIGGER",
+      "bar_time": 1797285000000
     },
     "B-PARTI_USDT": {
       "ready": true,
@@ -4851,11 +4868,11 @@
     "B-O_USDT": {
       "ready": true,
       "adaptive_length": 20,
-      "k": 89.65342216901585,
-      "d": 87.19203594172347,
-      "fisher": 1.079647775592221,
-      "z": 1.0428805149648392,
-      "prev_z": 0.5845345714983493,
+      "k": 91.24483877044133,
+      "d": 89.14535678879388,
+      "fisher": 1.171951524081431,
+      "z": 1.2352638385491936,
+      "prev_z": 1.0428805149648392,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -4863,7 +4880,7 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-THE_USDT": {
       "ready": true,
@@ -4901,12 +4918,12 @@
     },
     "B-FIGHT_USDT": {
       "ready": true,
-      "adaptive_length": 23,
-      "k": 88.53115683889787,
-      "d": 87.16806654645963,
-      "fisher": 1.0218602382366297,
-      "z": 1.5587912973773588,
-      "prev_z": 1.5686803620072982,
+      "adaptive_length": 24,
+      "k": 90.44694610798798,
+      "d": 88.22429882910154,
+      "fisher": 1.123951282656004,
+      "z": 1.5235066740003587,
+      "prev_z": 1.5587912973773588,
       "z_reversal_long": false,
       "z_reversal_short": true,
       "stoch_cross_long": true,
@@ -4914,7 +4931,7 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-ROBO_USDT": {
       "ready": true,
@@ -5003,20 +5020,20 @@
     },
     "B-RIVER_USDT": {
       "ready": true,
-      "adaptive_length": 34,
-      "k": 32.209737827715344,
-      "d": 41.115272575946705,
-      "fisher": -0.37207486750615926,
-      "z": -1.1957068767561234,
-      "prev_z": -0.8120305488198747,
-      "z_reversal_long": false,
+      "adaptive_length": 28,
+      "k": 30.860257363120905,
+      "d": 34.589707094406926,
+      "fisher": -0.40333026276964057,
+      "z": -1.1618640868072625,
+      "prev_z": -1.1957068767561234,
+      "z_reversal_long": true,
       "z_reversal_short": false,
       "stoch_cross_long": false,
       "stoch_cross_short": true,
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-HANA_USDT": {
       "ready": true,
@@ -5224,20 +5241,20 @@
     },
     "B-EDEN_USDT": {
       "ready": true,
-      "adaptive_length": 19,
-      "k": 87.55869106459716,
-      "d": 85.90731939322568,
-      "fisher": 0.9756435109342152,
-      "z": 1.6466720623726574,
-      "prev_z": 1.5086640868799917,
+      "adaptive_length": 31,
+      "k": 85.51708120750477,
+      "d": 85.83524693179663,
+      "fisher": 0.8878730977412218,
+      "z": 1.2652211024807516,
+      "prev_z": 1.6466720623726574,
       "z_reversal_long": false,
-      "z_reversal_short": false,
-      "stoch_cross_long": true,
-      "stoch_cross_short": false,
+      "z_reversal_short": true,
+      "stoch_cross_long": false,
+      "stoch_cross_short": true,
       "bull": false,
-      "bear": false,
-      "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bear": true,
+      "reason": "SHORT_TRIGGER",
+      "bar_time": 1797285000000
     },
     "B-IOTX_USDT": {
       "ready": true,
@@ -5326,12 +5343,12 @@
     },
     "B-AT_USDT": {
       "ready": true,
-      "adaptive_length": 33,
-      "k": 25.306541394154554,
-      "d": 25.387511112586505,
-      "fisher": -0.5411648019985987,
-      "z": 0.976320161950032,
-      "prev_z": 1.0464345726998492,
+      "adaptive_length": 34,
+      "k": 21.408098447373277,
+      "d": 23.896487869297413,
+      "fisher": -0.6502496889422774,
+      "z": 0.49465915220292844,
+      "prev_z": 0.9763201619500332,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": false,
@@ -5339,7 +5356,7 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
     "B-BABY_USDT": {
       "ready": true,
@@ -5513,29 +5530,12 @@
     },
     "B-TAIKO_USDT": {
       "ready": true,
-      "adaptive_length": 27,
-      "k": 21.789321789321974,
-      "d": 23.92876718458123,
-      "fisher": -0.6389930823123554,
-      "z": -0.42094165779997844,
-      "prev_z": -0.41407518139431326,
-      "z_reversal_long": false,
-      "z_reversal_short": false,
-      "stoch_cross_long": false,
-      "stoch_cross_short": true,
-      "bull": false,
-      "bear": false,
-      "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
-    },
-    "B-SAPIEN_USDT": {
-      "ready": true,
-      "adaptive_length": 29,
-      "k": 29.767441860465294,
-      "d": 29.147286821705606,
-      "fisher": -0.42919837672762196,
-      "z": 1.448995423647909,
-      "prev_z": 1.0497157444896534,
+      "adaptive_length": 33,
+      "k": 25.99067599067614,
+      "d": 22.989542756984733,
+      "fisher": -0.5232266137162827,
+      "z": 0.297870201691519,
+      "prev_z": -0.42094165779997844,
       "z_reversal_long": false,
       "z_reversal_short": false,
       "stoch_cross_long": true,
@@ -5543,16 +5543,16 @@
       "bull": false,
       "bear": false,
       "reason": "NO_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
     },
-    "B-MIRA_USDT": {
+    "B-SAPIEN_USDT": {
       "ready": true,
-      "adaptive_length": 24,
-      "k": 35.696400217688016,
-      "d": 38.99696648146244,
-      "fisher": -0.294282882193142,
-      "z": 1.4977502411669463,
-      "prev_z": 1.9101351735476242,
+      "adaptive_length": 32,
+      "k": 27.906976744186224,
+      "d": 29.19896640826885,
+      "fisher": -0.4745402773485685,
+      "z": 1.2554749154772182,
+      "prev_z": 1.448995423647906,
       "z_reversal_long": false,
       "z_reversal_short": true,
       "stoch_cross_long": false,
@@ -5560,12 +5560,41 @@
       "bull": false,
       "bear": true,
       "reason": "SHORT_TRIGGER",
-      "bar_time": 1797284700000
+      "bar_time": 1797285000000
+    },
+    "B-MIRA_USDT": {
+      "ready": true,
+      "adaptive_length": 26,
+      "k": 37.91877785093356,
+      "d": 38.63530679697313,
+      "fisher": -0.2464985575813862,
+      "z": 1.46261409443921,
+      "prev_z": 1.4977502411669463,
+      "z_reversal_long": false,
+      "z_reversal_short": true,
+      "stoch_cross_long": false,
+      "stoch_cross_short": true,
+      "bull": false,
+      "bear": true,
+      "reason": "SHORT_TRIGGER",
+      "bar_time": 1797285000000
     }
   },
-  "af_long_candidates": 27239,
-  "af_short_candidates": 27206,
+  "af_long_candidates": 27241,
+  "af_short_candidates": 27210,
   "journal": [
+    {
+      "event": "ENTRY",
+      "trade_id": "465fd9d6a7a2492fbd20e3d6420568a2",
+      "signal_id": "B-ICNT_USDT-1797285000000-1",
+      "pair": "B-ICNT_USDT",
+      "side": "LONG",
+      "entry_price": 0.43688736,
+      "quantity": 44738.49876140488,
+      "stop_price": 0.4347029232,
+      "target_price": 0.4412562336,
+      "time": "2026-12-14T21:56:36.228682+00:00"
+    },
     {
       "event": "FETCH_ERROR",
       "pair": "B-XAU_USDT",
