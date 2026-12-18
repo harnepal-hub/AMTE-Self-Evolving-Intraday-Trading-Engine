@@ -2,8 +2,8 @@
   "version": 8,
   "risk_model_version": 2,
   "day_ist": "2026-12-18",
-  "cash": 87435.1420613132,
-  "realized_pnl": -229.74013998345308,
+  "cash": 87598.49795450462,
+  "realized_pnl": -75.12863543703935,
   "daily_start_equity": 87673.62658994166,
   "daily_drawdown_rs": 300.4216924090142,
   "peak_equity": 101224.21033577555,
@@ -11,22 +11,7 @@
   "trades_today": 3,
   "locked": false,
   "lock_reason": "",
-  "position": {
-    "trade_id": "db6493563d534a269e329eb3bace8016",
-    "signal_id": "B-WLD_USDT-1797552000000-1",
-    "pair": "B-WLD_USDT",
-    "side": "LONG",
-    "entry_price": 0.22444487999999999,
-    "quantity": 77920.14364503053,
-    "entry_fee": 8.74438864499582,
-    "stop_price": 0.22332265559999998,
-    "target_price": 0.22668932879999998,
-    "opened_at": "2026-12-18T00:06:14.503201+00:00",
-    "kind": "TW_FILTERED_PLUS_AI",
-    "ai_score": 68.0,
-    "mfe_price": 0.22444487999999999,
-    "mae_price": 0.22444487999999999
-  },
+  "position": null,
   "last_signal": {
     "B-1000SATS_USDT": "1789724400000:1:CLOSED",
     "B-DOGE_USDT": "B-DOGE_USDT-1797505500000-1",
@@ -227,33 +212,33 @@
     "B-NOT_USDT": "B-NOT_USDT-1797549300000--1"
   },
   "last_processed_bar": {
-    "B-BTC_USDT": 1797552300000,
-    "B-ETH_USDT": 1797552300000,
-    "B-ZEC_USDT": 1797552300000,
-    "B-SOL_USDT": 1797552300000,
-    "B-XRP_USDT": 1797552300000,
-    "B-XAU_USDT": 1797552300000,
-    "B-NEAR_USDT": 1797552300000,
-    "B-CL_USDT": 1797552300000,
-    "B-DOGE_USDT": 1797552300000,
-    "B-HYPE_USDT": 1797552300000,
+    "B-BTC_USDT": 1797552600000,
+    "B-ETH_USDT": 1797552600000,
+    "B-ZEC_USDT": 1797552600000,
+    "B-SOL_USDT": 1797552600000,
+    "B-XRP_USDT": 1797552600000,
+    "B-XAU_USDT": 1797552600000,
+    "B-NEAR_USDT": 1797552600000,
+    "B-CL_USDT": 1797552600000,
+    "B-DOGE_USDT": 1797552600000,
+    "B-HYPE_USDT": 1797552600000,
     "B-BCH_USDT": 1796648100000,
     "B-UNI_USDT": 1797424200000,
-    "B-XAG_USDT": 1797552300000,
-    "B-BZ_USDT": 1797552300000,
-    "B-1000PEPE_USDT": 1797552300000,
-    "B-BNB_USDT": 1797552300000,
-    "B-SUI_USDT": 1797552300000,
+    "B-XAG_USDT": 1797552600000,
+    "B-BZ_USDT": 1797552600000,
+    "B-1000PEPE_USDT": 1797552600000,
+    "B-BNB_USDT": 1797552600000,
+    "B-SUI_USDT": 1797552600000,
     "B-NIL_USDT": 1791278700000,
     "B-MUBARAK_USDT": 1791218700000,
-    "B-ADA_USDT": 1797552300000,
+    "B-ADA_USDT": 1797552600000,
     "B-LTC_USDT": 1797493800000,
     "B-TAO_USDT": 1797453600000,
-    "B-WLD_USDT": 1797552300000,
-    "B-ENA_USDT": 1797552300000,
+    "B-WLD_USDT": 1797552600000,
+    "B-ENA_USDT": 1797552600000,
     "B-AVAX_USDT": 1797119100000,
     "B-PENGU_USDT": 1790581500000,
-    "B-LINK_USDT": 1797552300000,
+    "B-LINK_USDT": 1797552600000,
     "B-ARB_USDT": 1794445500000,
     "B-TRUMP_USDT": 1797513600000,
     "B-ONE_USDT": 1794496800000,
@@ -267,13 +252,13 @@
     "B-BROCCOLI714_USDT": 1790332500000,
     "B-QNT_USDT": 1797191700000,
     "B-XLM_USDT": 1797037500000,
-    "B-BTW_USDT": 1797552300000,
+    "B-BTW_USDT": 1797552600000,
     "B-PHA_USDT": 1792532400000,
     "B-BR_USDT": 1797421500000,
     "B-AAVE_USDT": 1797193200000,
     "B-PUMP_USDT": 1796510700000,
     "B-RARE_USDT": 1794933900000,
-    "B-FIL_USDT": 1797552300000,
+    "B-FIL_USDT": 1797552600000,
     "B-Q_USDT": 1793520600000,
     "B-ARK_USDT": 1797447900000,
     "B-DASH_USDT": 1790554200000,
@@ -302,7 +287,7 @@
     "B-LYN_USDT": 1794125400000,
     "B-RLC_USDT": 1791805500000,
     "B-ORCA_USDT": 1791469500000,
-    "B-CAP_USDT": 1797552300000,
+    "B-CAP_USDT": 1797552600000,
     "B-API3_USDT": 1791339000000,
     "B-RAYSOL_USDT": 1791468900000,
     "B-MET_USDT": 1794150000000,
@@ -359,7 +344,7 @@
     "B-HAEDAL_USDT": 1795846800000,
     "B-XAN_USDT": 1793258400000,
     "B-BLESS_USDT": 1796793900000,
-    "B-INIT_USDT": 1797552300000,
+    "B-INIT_USDT": 1797552600000,
     "B-PARTI_USDT": 1795976400000,
     "B-TRX_USDT": 1793580300000,
     "B-SOPH_USDT": 1794846000000,
@@ -415,7 +400,7 @@
     "B-PORTAL_USDT": 1796836800000,
     "B-BLUR_USDT": 1795899000000,
     "B-CFG_USDT": 1795930800000,
-    "B-O_USDT": 1797552300000,
+    "B-O_USDT": 1797552600000,
     "B-THE_USDT": 1796019900000,
     "B-LAB_USDT": 1795979400000,
     "B-FIGHT_USDT": 1797437700000,
@@ -424,13 +409,13 @@
     "B-SWARMS_USDT": 1796109600000,
     "B-RE_USDT": 1796124900000,
     "B-VANA_USDT": 1796277900000,
-    "B-RIVER_USDT": 1797552300000,
+    "B-RIVER_USDT": 1797552600000,
     "B-HANA_USDT": 1796206800000,
     "B-MEME_USDT": 1796580000000,
     "B-APE_USDT": 1796296500000,
     "B-ALGO_USDT": 1797015300000,
     "B-STABLE_USDT": 1796444400000,
-    "B-POWER_USDT": 1797552300000,
+    "B-POWER_USDT": 1797552600000,
     "B-AVAAI_USDT": 1796670300000,
     "B-AZTEC_USDT": 1796721600000,
     "B-ZETA_USDT": 1796988900000,
@@ -453,11 +438,11 @@
     "B-TAIKO_USDT": 1797325500000,
     "B-SAPIEN_USDT": 1797320100000,
     "B-MIRA_USDT": 1797325500000,
-    "B-FRAX_USDT": 1797552300000,
+    "B-FRAX_USDT": 1797552600000,
     "B-JELLYJELLY_USDT": 1797498900000,
-    "B-CLO_USDT": 1797552300000,
-    "B-JASMY_USDT": 1797552300000,
-    "B-NOT_USDT": 1797552300000
+    "B-CLO_USDT": 1797552600000,
+    "B-JASMY_USDT": 1797552600000,
+    "B-NOT_USDT": 1797552600000
   },
   "pairs": [
     "B-BTC_USDT",
@@ -491,17 +476,50 @@
     "B-FIL_USDT",
     "B-SUI_USDT"
   ],
-  "events": 717670,
+  "events": 717700,
   "signals": 3579,
   "rejected_signals": 2891,
   "accepted_signals": 687,
   "errors": 230,
-  "updated_at": "2026-12-18T00:10:53.607344+00:00",
-  "heartbeat_at": "2026-12-18T00:10:53.607344+00:00",
-  "run_started_at": "2026-12-18T00:06:11.850629+00:00",
-  "run_finished_at": "2026-12-18T00:10:53.607344+00:00",
+  "updated_at": "2026-12-18T00:20:11.267827+00:00",
+  "heartbeat_at": "2026-12-18T00:20:11.267827+00:00",
+  "run_started_at": "2026-12-18T00:15:27.273212+00:00",
+  "run_finished_at": "2026-12-18T00:20:11.267827+00:00",
   "status": "LIVE_PAPER",
   "journal": [
+    {
+      "event": "EXIT",
+      "trade_id": "db6493563d534a269e329eb3bace8016",
+      "signal_id": "B-WLD_USDT-1797552000000-1",
+      "pair": "B-WLD_USDT",
+      "side": "LONG",
+      "entry_time": "2026-12-18T00:06:14.503201+00:00",
+      "exit_time": "2026-12-18T00:15:28.953535+00:00",
+      "entry_price": 0.22444487999999999,
+      "exit_price": 0.22665466,
+      "stop_price": 0.22332265559999998,
+      "target_price": 0.22668932879999998,
+      "quantity": 77920.14364503053,
+      "entry_fee": 8.74438864499582,
+      "exit_fee": 8.830481832507777,
+      "fees": 17.574870477503595,
+      "gross_pnl": 172.18637502391732,
+      "net_pnl": 154.61150454641373,
+      "reason": "TAKE_PROFIT",
+      "hold_seconds": 554.45032,
+      "mfe_price": 0.22444487999999999,
+      "mae_price": 0.22444487999999999,
+      "mfe_pct": 0.0,
+      "mae_pct": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "signal_source": "TW_FILTERED_PLUS_AI",
+      "ai_confidence": 68.0,
+      "trigger_bid": 0.2267,
+      "trigger_ask": 0.2268,
+      "stop_overshoot_pct": 0.0,
+      "time": "2026-12-18T00:15:28.953551+00:00"
+    },
     {
       "event": "SIGNAL_REJECTED",
       "signal_id": "B-FIL_USDT-1797552000000-1",
@@ -21700,77 +21718,44 @@
       "signal_source": "TW_FILTERED_PLUS_AI",
       "ai_confidence": 24.0,
       "time": "2026-11-28T14:50:29.541703+00:00"
-    },
-    {
-      "event": "EXIT",
-      "trade_id": "1916e4779318466b840ca19a04d306d0",
-      "signal_id": "B-ETH_USDT-1795845600000--1",
-      "pair": "B-ETH_USDT",
-      "side": "SHORT",
-      "entry_time": "2026-11-28T06:05:12.191782+00:00",
-      "exit_time": "2026-11-28T13:49:32.410372+00:00",
-      "entry_price": 1652.6694,
-      "exit_price": 1636.267188,
-      "stop_price": 1660.9327469999998,
-      "target_price": 1636.142706,
-      "quantity": 10.836692197813923,
-      "entry_fee": 8.95473479627291,
-      "exit_fee": 8.865861934869265,
-      "fees": 17.820596731142174,
-      "gross_pnl": 177.7457228072895,
-      "net_pnl": 159.92512607614734,
-      "reason": "TAKE_PROFIT",
-      "hold_seconds": 27860.218578,
-      "mfe_price": 1635.16,
-      "mae_price": 1660.89,
-      "mfe_pct": 0.01059461741108047,
-      "mae_pct": 0.004974134572831144,
-      "mfe_r": 2.1189234822160943,
-      "mae_r": 0.9948269145662288,
-      "signal_source": "TW_FILTERED_PLUS_AI",
-      "ai_confidence": 24.0,
-      "trigger_bid": 1635.93,
-      "trigger_ask": 1635.94,
-      "stop_overshoot_pct": 0.0,
-      "time": "2026-11-28T13:49:32.410384+00:00"
     }
   ],
   "signal_map": {
     "B-BTC_USDT": {
       "tw": 0,
-      "ai": "SHORT",
-      "confidence": 16.0,
-      "bar_time": 1797552300000
+      "ai": "NO TRADE",
+      "confidence": 48.0,
+      "bar_time": 1797552600000
     },
     "B-ETH_USDT": {
       "tw": 0,
       "ai": "SHORT",
       "confidence": 16.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-ZEC_USDT": {
       "tw": 0,
-      "ai": "SHORT",
-      "confidence": 16.0,
-      "bar_time": 1797552300000
+      "ai": "NO TRADE",
+      "confidence": 40.0,
+      "bar_time": 1797552600000
     },
     "B-SOL_USDT": {
       "tw": 0,
       "ai": "SHORT",
       "confidence": 16.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-XAU_USDT": {
       "tw": 0,
       "ai": "SHORT",
       "confidence": 16.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-XRP_USDT": {
       "tw": 0,
       "ai": "NO TRADE",
-      "confidence": 40.0,
-      "bar_time": 1797552300000
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-UNI_USDT": {
       "tw": 0,
@@ -21780,27 +21765,27 @@
     },
     "B-CL_USDT": {
       "tw": 0,
-      "ai": "LONG",
-      "confidence": 68.0,
-      "bar_time": 1797552300000
+      "ai": "NO TRADE",
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-HYPE_USDT": {
       "tw": 0,
       "ai": "SHORT",
       "confidence": 16.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-NEAR_USDT": {
       "tw": 0,
       "ai": "SHORT",
       "confidence": 16.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-XAG_USDT": {
       "tw": 0,
-      "ai": "NO TRADE",
-      "confidence": 40.0,
-      "bar_time": 1797552300000
+      "ai": "SHORT",
+      "confidence": 24.0,
+      "bar_time": 1797552600000
     },
     "B-ONE_USDT": {
       "tw": 0,
@@ -21812,7 +21797,7 @@
       "tw": 0,
       "ai": "SHORT",
       "confidence": 16.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-ARB_USDT": {
       "tw": 0,
@@ -21823,14 +21808,14 @@
     "B-BZ_USDT": {
       "tw": 0,
       "ai": "NO TRADE",
-      "confidence": 40.0,
-      "bar_time": 1797552300000
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-DOGE_USDT": {
       "tw": 0,
-      "ai": "SHORT",
-      "confidence": 16.0,
-      "bar_time": 1797552300000
+      "ai": "NO TRADE",
+      "confidence": 40.0,
+      "bar_time": 1797552600000
     },
     "B-LSK_USDT": {
       "tw": 0,
@@ -21846,15 +21831,15 @@
     },
     "B-ENA_USDT": {
       "tw": 0,
-      "ai": "SHORT",
-      "confidence": 16.0,
-      "bar_time": 1797552300000
+      "ai": "NO TRADE",
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-SUI_USDT": {
       "tw": 0,
-      "ai": "SHORT",
-      "confidence": 16.0,
-      "bar_time": 1797552300000
+      "ai": "NO TRADE",
+      "confidence": 40.0,
+      "bar_time": 1797552600000
     },
     "B-G_USDT": {
       "tw": 0,
@@ -21864,21 +21849,21 @@
     },
     "B-1000PEPE_USDT": {
       "tw": 0,
-      "ai": "NO TRADE",
-      "confidence": 40.0,
-      "bar_time": 1797552300000
+      "ai": "LONG",
+      "confidence": 68.0,
+      "bar_time": 1797552600000
     },
     "B-WLD_USDT": {
       "tw": 0,
       "ai": "LONG",
       "confidence": 68.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-ADA_USDT": {
       "tw": 0,
       "ai": "NO TRADE",
-      "confidence": 48.0,
-      "bar_time": 1797552300000
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-BR_USDT": {
       "tw": 0,
@@ -21913,8 +21898,8 @@
     "B-LINK_USDT": {
       "tw": 0,
       "ai": "NO TRADE",
-      "confidence": 40.0,
-      "bar_time": 1797552300000
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-PUMP_USDT": {
       "tw": 0,
@@ -21979,8 +21964,8 @@
     "B-FIL_USDT": {
       "tw": 0,
       "ai": "NO TRADE",
-      "confidence": 40.0,
-      "bar_time": 1797552300000
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-ZAMA_USDT": {
       "tw": 0,
@@ -22093,8 +22078,8 @@
     "B-BTW_USDT": {
       "tw": 0,
       "ai": "SHORT",
-      "confidence": 16.0,
-      "bar_time": 1797552300000
+      "confidence": 24.0,
+      "bar_time": 1797552600000
     },
     "B-PHA_USDT": {
       "tw": 0,
@@ -22268,7 +22253,7 @@
       "tw": 0,
       "ai": "LONG",
       "confidence": 84.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-API3_USDT": {
       "tw": 0,
@@ -22586,7 +22571,7 @@
       "tw": 0,
       "ai": "LONG",
       "confidence": 84.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-PARTI_USDT": {
       "tw": 0,
@@ -22916,7 +22901,7 @@
       "tw": 0,
       "ai": "LONG",
       "confidence": 84.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-THE_USDT": {
       "tw": 0,
@@ -22970,7 +22955,7 @@
       "tw": 0,
       "ai": "SHORT",
       "confidence": 16.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-HANA_USDT": {
       "tw": 0,
@@ -23004,9 +22989,9 @@
     },
     "B-POWER_USDT": {
       "tw": 0,
-      "ai": "LONG",
-      "confidence": 68.0,
-      "bar_time": 1797552300000
+      "ai": "NO TRADE",
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-AVAAI_USDT": {
       "tw": 0,
@@ -23137,8 +23122,8 @@
     "B-FRAX_USDT": {
       "tw": 0,
       "ai": "SHORT",
-      "confidence": 24.0,
-      "bar_time": 1797552300000
+      "confidence": 16.0,
+      "bar_time": 1797552600000
     },
     "B-JELLYJELLY_USDT": {
       "tw": 0,
@@ -23150,19 +23135,19 @@
       "tw": 0,
       "ai": "LONG",
       "confidence": 84.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     },
     "B-JASMY_USDT": {
       "tw": 0,
-      "ai": "SHORT",
-      "confidence": 16.0,
-      "bar_time": 1797552300000
+      "ai": "NO TRADE",
+      "confidence": 60.0,
+      "bar_time": 1797552600000
     },
     "B-NOT_USDT": {
       "tw": 0,
       "ai": "SHORT",
       "confidence": 16.0,
-      "bar_time": 1797552300000
+      "bar_time": 1797552600000
     }
   }
 }
